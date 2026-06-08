@@ -1,0 +1,8 @@
+com\mycompany\codevault\ui\MainFrame.class
+com\mycompany\codevault\models\Project.class
+com\mycompany\codevault\Services\CodeRunnerService$1.class
+com\mycompany\codevault\models\Version.class
+com\mycompany\codevault\Services\VersionService.class
+com\mycompany\codevault\Services\CodeRunnerService.class
+com\mycompany\codevault\CodeVault.class
+com\mycompany\codevault\database\DatabaseManager.class
